@@ -26,13 +26,13 @@ x install restic
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7.8 / 10**
+总评分: **7.5 / 10**
 
 评分最低的几项:
 
+- **Code-Review** (2/10) — Found 2/8 approved changesets -- score normalized to 2
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
-- **SAST** (0/10) — SAST tool is not run on all commits -- score normalized to 0
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install restic
 
 ## 流行度
 
-- **Star**: 37,567 · **Fork**: 2,005 · **开放 issue**: 3,068 · **贡献者**: 454
+- **Star**: 37,610 · **Fork**: 2,009 · **开放 issue**: 3,068 · **贡献者**: 453
 
 ## 累计统计
 
-- **发布数**: 52 · **已合并 PR**: 2519 · **开放 PR**: 151 · **已关闭 issue**: 2578 · **开放 issue**: 490 · **提交数**: 10024
+- **发布数**: 52 · **已合并 PR**: 2518 · **开放 PR**: 158 · **已关闭 issue**: 2578 · **开放 issue**: 490 · **提交数**: 10024
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 24 | 28 | 6 | 14 | 84 |
-| last60d | 2026-10-01 | 1 | 40 | 48 | 13 | 27 | 117 |
-| 90d | 2026-09-01 | 1 | 53 | 61 | 18 | 34 | 132 |
-| last180d | 2026-06-03 | 3 | 135 | 99 | 57 | 58 | 329 |
-| 360d | 2025-12-05 | 3 | 224 | 120 | 109 | 84 | 618 |
-| last720d | 2024-12-10 | 5 | 417 | 138 | 221 | 168 | 1283 |
+| 30d | 2026-11-01 | 1 | 20 | 35 | 6 | 13 | 84 |
+| last60d | 2026-10-02 | 1 | 40 | 54 | 13 | 25 | 117 |
+| 90d | 2026-09-02 | 1 | 53 | 68 | 18 | 33 | 132 |
+| last180d | 2026-06-04 | 3 | 132 | 106 | 57 | 58 | 329 |
+| 360d | 2025-12-06 | 3 | 224 | 127 | 109 | 84 | 618 |
+| last720d | 2024-12-11 | 5 | 417 | 145 | 221 | 168 | 1283 |
 
 ## Release 资产
 
@@ -108,4 +108,4 @@ restic 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:00:25Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:35:11Z._

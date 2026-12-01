@@ -26,13 +26,13 @@ Total: **82,444** lines of code across **595** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.8 / 10**
+Overall score: **7.5 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (2/10) — Found 2/8 approved changesets -- score normalized to 2
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
-- **SAST** (0/10) — SAST tool is not run on all commits -- score normalized to 0
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 37,567 · **Forks**: 2,005 · **Open issues**: 3,068 · **Contributors**: 454
+- **Stars**: 37,610 · **Forks**: 2,009 · **Open issues**: 3,068 · **Contributors**: 453
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 2519 · **Open PRs**: 151 · **Closed issues**: 2578 · **Open issues**: 490 · **Commits**: 10024
+- **Releases**: 52 · **Merged PRs**: 2518 · **Open PRs**: 158 · **Closed issues**: 2578 · **Open issues**: 490 · **Commits**: 10024
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 24 | 28 | 6 | 14 | 84 |
-| last60d | 2026-10-01 | 1 | 40 | 48 | 13 | 27 | 117 |
-| 90d | 2026-09-01 | 1 | 53 | 61 | 18 | 34 | 132 |
-| last180d | 2026-06-03 | 3 | 135 | 99 | 57 | 58 | 329 |
-| 360d | 2025-12-05 | 3 | 224 | 120 | 109 | 84 | 618 |
-| last720d | 2024-12-10 | 5 | 417 | 138 | 221 | 168 | 1283 |
+| 30d | 2026-11-01 | 1 | 20 | 35 | 6 | 13 | 84 |
+| last60d | 2026-10-02 | 1 | 40 | 54 | 13 | 25 | 117 |
+| 90d | 2026-09-02 | 1 | 53 | 68 | 18 | 33 | 132 |
+| last180d | 2026-06-04 | 3 | 132 | 106 | 57 | 58 | 329 |
+| 360d | 2025-12-06 | 3 | 224 | 127 | 109 | 84 | 618 |
+| last720d | 2024-12-11 | 5 | 417 | 145 | 221 | 168 | 1283 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for restic lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:00:25Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:35:10Z._
