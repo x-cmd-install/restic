@@ -14,12 +14,12 @@ x install restic
 
 ## 代码洞察
 
-合计: **82,444** 行代码（覆盖前 5 种语言、共 **595** 个文件）。
+合计: **82,455** 行代码（覆盖前 5 种语言、共 **595** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 71,482 | 6,213 | 13,670 | 566 |
-| ReStructuredText | 6,575 | 0 | 2,092 | 23 |
+| Go | 71,482 | 6,215 | 13,670 | 566 |
+| ReStructuredText | 6,586 | 0 | 2,096 | 23 |
 | Sh | 3,798 | 52 | 324 | 4 |
 | PowerShell | 159 | 63 | 48 | 1 |
 | Zsh | 146 | 36 | 30 | 1 |
@@ -43,27 +43,27 @@ x install restic
 ## 发布
 
 - **最新版本**: `v0.20.0` (2026-11-19)
-- **最近提交**: 2026-11-29
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 29 个
 
 ## 流行度
 
-- **Star**: 37,610 · **Fork**: 2,009 · **开放 issue**: 3,068 · **贡献者**: 453
+- **Star**: 37,636 · **Fork**: 2,012 · **开放 issue**: 3,069 · **贡献者**: 456
 
 ## 累计统计
 
-- **发布数**: 52 · **已合并 PR**: 2518 · **开放 PR**: 158 · **已关闭 issue**: 2578 · **开放 issue**: 490 · **提交数**: 10024
+- **发布数**: 52 · **已合并 PR**: 2527 · **开放 PR**: 153 · **已关闭 issue**: 2580 · **开放 issue**: 489 · **提交数**: 10034
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 20 | 35 | 6 | 13 | 84 |
-| last60d | 2026-10-02 | 1 | 40 | 54 | 13 | 25 | 117 |
-| 90d | 2026-09-02 | 1 | 53 | 68 | 18 | 33 | 132 |
-| last180d | 2026-06-04 | 3 | 132 | 106 | 57 | 58 | 329 |
-| 360d | 2025-12-06 | 3 | 224 | 127 | 109 | 84 | 618 |
-| last720d | 2024-12-11 | 5 | 417 | 145 | 221 | 168 | 1283 |
+| 30d | 2026-11-02 | 1 | 28 | 30 | 7 | 12 | 94 |
+| last60d | 2026-10-03 | 1 | 47 | 46 | 14 | 25 | 127 |
+| 90d | 2026-09-03 | 1 | 61 | 63 | 18 | 33 | 142 |
+| last180d | 2026-06-05 | 3 | 136 | 101 | 58 | 58 | 339 |
+| 360d | 2025-12-07 | 3 | 232 | 122 | 110 | 84 | 628 |
+| last720d | 2024-12-12 | 5 | 425 | 140 | 222 | 167 | 1293 |
 
 ## Release 资产
 
@@ -99,6 +99,24 @@ x install restic
 | [SHA256SUMS](https://github.com/restic/restic/releases/download/v0.20.0/SHA256SUMS) | 2.4 KiB | `other` |
 | [SHA256SUMS.asc](https://github.com/restic/restic/releases/download/v0.20.0/SHA256SUMS.asc) | 833 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/restic) 上共有 **159** 个发行版报告此项目。**36** 个 ✅ 已是最新上游版本，**96** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.20.0` | ✅ latest |
+| Debian 13 | `0.18.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.18.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.16.4` | ⚠️ outdated |
+| Arch | `0.20.0` | ✅ latest |
+| Homebrew | `0.20.0` | ✅ latest |
+| Fedora rawhide | `0.19.1` | ⚠️ outdated |
+| Nix unstable | `0.20.0` | ✅ latest |
+| Void | `0.20.0` | ✅ latest |
+| Alpine edge | `0.20.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.20.0` | ✅ latest |
+
 ## 改进这些数据
 
 restic 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `restic` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -108,4 +126,4 @@ restic 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T17:35:11Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T23:27:04Z._

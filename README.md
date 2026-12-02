@@ -14,12 +14,12 @@ x install restic
 
 ## Code insight
 
-Total: **82,444** lines of code across **595** files in the top 5 languages.
+Total: **82,455** lines of code across **595** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 71,482 | 6,213 | 13,670 | 566 |
-| ReStructuredText | 6,575 | 0 | 2,092 | 23 |
+| Go | 71,482 | 6,215 | 13,670 | 566 |
+| ReStructuredText | 6,586 | 0 | 2,096 | 23 |
 | Sh | 3,798 | 52 | 324 | 4 |
 | PowerShell | 159 | 63 | 48 | 1 |
 | Zsh | 146 | 36 | 30 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.20.0` (2026-11-19)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-02
 - **Assets in release**: 29
 
 ## Popularity
 
-- **Stars**: 37,610 · **Forks**: 2,009 · **Open issues**: 3,068 · **Contributors**: 453
+- **Stars**: 37,636 · **Forks**: 2,012 · **Open issues**: 3,069 · **Contributors**: 456
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 2518 · **Open PRs**: 158 · **Closed issues**: 2578 · **Open issues**: 490 · **Commits**: 10024
+- **Releases**: 52 · **Merged PRs**: 2527 · **Open PRs**: 153 · **Closed issues**: 2580 · **Open issues**: 489 · **Commits**: 10034
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 20 | 35 | 6 | 13 | 84 |
-| last60d | 2026-10-02 | 1 | 40 | 54 | 13 | 25 | 117 |
-| 90d | 2026-09-02 | 1 | 53 | 68 | 18 | 33 | 132 |
-| last180d | 2026-06-04 | 3 | 132 | 106 | 57 | 58 | 329 |
-| 360d | 2025-12-06 | 3 | 224 | 127 | 109 | 84 | 618 |
-| last720d | 2024-12-11 | 5 | 417 | 145 | 221 | 168 | 1283 |
+| 30d | 2026-11-02 | 1 | 28 | 30 | 7 | 12 | 94 |
+| last60d | 2026-10-03 | 1 | 47 | 46 | 14 | 25 | 127 |
+| 90d | 2026-09-03 | 1 | 61 | 63 | 18 | 33 | 142 |
+| last180d | 2026-06-05 | 3 | 136 | 101 | 58 | 58 | 339 |
+| 360d | 2025-12-07 | 3 | 232 | 122 | 110 | 84 | 628 |
+| last720d | 2024-12-12 | 5 | 425 | 140 | 222 | 167 | 1293 |
 
 ## Release assets
 
@@ -99,6 +99,24 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/restic/restic/releases/download/v0.20.0/SHA256SUMS) | 2.4 KiB | `other` |
 | [SHA256SUMS.asc](https://github.com/restic/restic/releases/download/v0.20.0/SHA256SUMS.asc) | 833 B | `other` |
 
+## Distribution status
+
+Reported by **159** distros on [repology.org](https://repology.org/project/restic). **36** are ✅ on the latest upstream release, **96** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.20.0` | ✅ latest |
+| Debian 13 | `0.18.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.18.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.16.4` | ⚠️ outdated |
+| Arch | `0.20.0` | ✅ latest |
+| Homebrew | `0.20.0` | ✅ latest |
+| Fedora rawhide | `0.19.1` | ⚠️ outdated |
+| Nix unstable | `0.20.0` | ✅ latest |
+| Void | `0.20.0` | ✅ latest |
+| Alpine edge | `0.20.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.20.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for restic lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `restic` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +126,4 @@ Install metadata for restic lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:35:10Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:27:03Z._
