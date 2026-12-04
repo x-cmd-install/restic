@@ -48,7 +48,7 @@ x install restic
 
 ## 流行度
 
-- **Star**: 37,636 · **Fork**: 2,012 · **开放 issue**: 3,069 · **贡献者**: 456
+- **Star**: 37,662 · **Fork**: 2,012 · **开放 issue**: 3,069 · **贡献者**: 456
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install restic
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 28 | 30 | 7 | 12 | 94 |
-| last60d | 2026-10-03 | 1 | 47 | 46 | 14 | 25 | 127 |
-| 90d | 2026-09-03 | 1 | 61 | 63 | 18 | 33 | 142 |
-| last180d | 2026-06-05 | 3 | 136 | 101 | 58 | 58 | 339 |
-| 360d | 2025-12-07 | 3 | 232 | 122 | 110 | 84 | 628 |
-| last720d | 2024-12-12 | 5 | 425 | 140 | 222 | 167 | 1293 |
+| 30d | 2026-11-04 | 1 | 27 | 30 | 6 | 12 | 94 |
+| last60d | 2026-10-05 | 1 | 44 | 44 | 14 | 25 | 127 |
+| 90d | 2026-09-05 | 1 | 60 | 62 | 18 | 33 | 142 |
+| last180d | 2026-06-07 | 3 | 133 | 100 | 56 | 58 | 339 |
+| 360d | 2025-12-09 | 3 | 232 | 122 | 110 | 84 | 628 |
+| last720d | 2024-12-14 | 5 | 425 | 140 | 222 | 166 | 1293 |
 
 ## Release 资产
 
@@ -99,24 +99,6 @@ x install restic
 | [SHA256SUMS](https://github.com/restic/restic/releases/download/v0.20.0/SHA256SUMS) | 2.4 KiB | `other` |
 | [SHA256SUMS.asc](https://github.com/restic/restic/releases/download/v0.20.0/SHA256SUMS.asc) | 833 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/restic) 上共有 **159** 个发行版报告此项目。**36** 个 ✅ 已是最新上游版本，**96** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.20.0` | ✅ latest |
-| Debian 13 | `0.18.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.18.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.16.4` | ⚠️ outdated |
-| Arch | `0.20.0` | ✅ latest |
-| Homebrew | `0.20.0` | ✅ latest |
-| Fedora rawhide | `0.19.1` | ⚠️ outdated |
-| Nix unstable | `0.20.0` | ✅ latest |
-| Void | `0.20.0` | ✅ latest |
-| Alpine edge | `0.20.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.20.0` | ✅ latest |
-
 ## 改进这些数据
 
 restic 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `restic` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -126,4 +108,4 @@ restic 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T23:27:04Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T01:35:04Z._
