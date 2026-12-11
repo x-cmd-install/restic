@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 37,862 · **Forks**: 2,032 · **Open issues**: 3,072 · **Contributors**: 456
+- **Stars**: 37,882 · **Forks**: 2,034 · **Open issues**: 3,073 · **Contributors**: 456
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 2528 · **Open PRs**: 161 · **Closed issues**: 2582 · **Open issues**: 490 · **Commits**: 10035
+- **Releases**: 52 · **Merged PRs**: 2528 · **Open PRs**: 163 · **Closed issues**: 2582 · **Open issues**: 491 · **Commits**: 10035
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 25 | 36 | 6 | 10 | 91 |
-| last60d | 2026-10-11 | 1 | 43 | 52 | 13 | 25 | 124 |
-| 90d | 2026-09-11 | 1 | 59 | 68 | 18 | 32 | 143 |
-| last180d | 2026-06-13 | 2 | 118 | 108 | 53 | 58 | 249 |
-| 360d | 2025-12-15 | 3 | 232 | 130 | 109 | 86 | 629 |
-| last720d | 2024-12-20 | 5 | 420 | 147 | 220 | 168 | 1292 |
+| 30d | 2026-11-11 | 1 | 25 | 38 | 6 | 11 | 91 |
+| last60d | 2026-10-12 | 1 | 43 | 54 | 13 | 25 | 124 |
+| 90d | 2026-09-12 | 1 | 59 | 70 | 18 | 33 | 143 |
+| last180d | 2026-06-14 | 2 | 111 | 110 | 53 | 59 | 249 |
+| 360d | 2025-12-16 | 3 | 232 | 132 | 109 | 87 | 629 |
+| last720d | 2024-12-21 | 5 | 420 | 149 | 220 | 169 | 1292 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for restic lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:45:07Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:44:30Z._
