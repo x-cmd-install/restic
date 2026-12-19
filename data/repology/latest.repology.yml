@@ -1,3 +1,78 @@
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: restic
+  binnames:
+    - restic
+  visiblename: restic
+  version: 0.11.0
+  origversion: 0.11.0-1
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - felix+debian@gueux.org
+    - stapelberg@debian.org
+  categories:
+    - utils
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: restic
+  binnames:
+    - restic
+  visiblename: restic
+  version: 0.18.0
+  origversion: 0.18.0-1
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - felix@debian.org
+    - stapelberg@debian.org
+  categories:
+    - utils
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: restic
+  binnames:
+    - restic
+  visiblename: restic
+  version: 0.14.0
+  origversion: 0.14.0-1
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - felix@debian.org
+    - stapelberg@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: restic
+  binnames:
+    - restic
+  visiblename: restic
+  version: 0.18.0
+  origversion: 0.18.0-1
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - felix@debian.org
+    - stapelberg@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: restic
+  binnames:
+    - restic
+  visiblename: restic
+  version: 0.19.1
+  origversion: 0.19.1-1
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - felix@debian.org
+    - stapelberg@debian.org
+  categories:
+    - misc
 - repo: aerynos
   srcname: restic
   visiblename: restic
@@ -33,13 +108,6 @@
     - soeren+alpine@soeren-tempel.net
   licenses:
     - BSD-2-Clause
-- repo: homebrew
-  srcname: restic
-  visiblename: restic
-  version: 0.20.0
-  origversion: null
-  status: newest
-  summary: Fast, efficient and secure backup program
 - repo: alpine_3_18
   subrepo: community
   srcname: restic
@@ -157,6 +225,21 @@
     - soeren+alpine@soeren-tempel.net
   licenses:
     - BSD-2-Clause
+- repo: debian_11
+  subrepo: bullseye/main
+  srcname: restic
+  binnames:
+    - restic
+  visiblename: restic
+  version: 0.11.0
+  origversion: 0.11.0-1
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - felix+debian@gueux.org
+    - stapelberg@debian.org
+  categories:
+    - misc
 - repo: alpine_3_20
   subrepo: community
   srcname: restic
@@ -170,13 +253,6 @@
     - soeren+alpine@soeren-tempel.net
   licenses:
     - BSD-2-Clause
-- repo: homebrew
-  srcname: restic
-  visiblename: restic
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Fast, efficient and secure backup program
 - repo: alpine_3_21
   subrepo: community
   srcname: restic
@@ -203,402 +279,373 @@
     - soeren+alpine@soeren-tempel.net
   licenses:
     - BSD-2-Clause
-- repo: debian_12
-  subrepo: bookworm/main
+- repo: alpine_3_21
+  subrepo: community
+  srcname: restic
+  binname: restic-doc
+  visiblename: restic-doc
+  version: 0.17.3
+  origversion: 0.17.3-r5
+  status: outdated
+  summary: Fast, secure, efficient backup program (documentation)
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_21
+  subrepo: community
+  srcname: restic
+  binname: restic-fish-completion
+  visiblename: restic-fish-completion
+  version: 0.17.3
+  origversion: 0.17.3-r5
+  status: outdated
+  summary: Fish completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_21
+  subrepo: community
+  srcname: restic
+  binname: restic-zsh-completion
+  visiblename: restic-zsh-completion
+  version: 0.17.3
+  origversion: 0.17.3-r5
+  status: outdated
+  summary: Zsh completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: restic
+  binname: restic
+  visiblename: restic
+  version: 0.18.0
+  origversion: 0.18.0-r7
+  status: outdated
+  summary: Fast, secure, efficient backup program
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: restic
+  binname: restic-bash-completion
+  visiblename: restic-bash-completion
+  version: 0.18.0
+  origversion: 0.18.0-r7
+  status: outdated
+  summary: Bash completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: restic
+  binname: restic-doc
+  visiblename: restic-doc
+  version: 0.18.0
+  origversion: 0.18.0-r7
+  status: outdated
+  summary: Fast, secure, efficient backup program (documentation)
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: restic
+  binname: restic-fish-completion
+  visiblename: restic-fish-completion
+  version: 0.18.0
+  origversion: 0.18.0-r7
+  status: outdated
+  summary: Fish completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: restic
+  binname: restic-zsh-completion
+  visiblename: restic-zsh-completion
+  version: 0.18.0
+  origversion: 0.18.0-r7
+  status: outdated
+  summary: Zsh completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: restic
+  binname: restic
+  visiblename: restic
+  version: 0.18.1
+  origversion: 0.18.1-r7
+  status: outdated
+  summary: Fast, secure, efficient backup program
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: restic
+  binname: restic-bash-completion
+  visiblename: restic-bash-completion
+  version: 0.18.1
+  origversion: 0.18.1-r7
+  status: outdated
+  summary: Bash completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: restic
+  binname: restic-doc
+  visiblename: restic-doc
+  version: 0.18.1
+  origversion: 0.18.1-r7
+  status: outdated
+  summary: Fast, secure, efficient backup program (documentation)
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: restic
+  binname: restic-fish-completion
+  visiblename: restic-fish-completion
+  version: 0.18.1
+  origversion: 0.18.1-r7
+  status: outdated
+  summary: Fish completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: restic
+  binname: restic-zsh-completion
+  visiblename: restic-zsh-completion
+  version: 0.18.1
+  origversion: 0.18.1-r7
+  status: outdated
+  summary: Zsh completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: restic
+  binname: restic
+  visiblename: restic
+  version: 0.18.1
+  origversion: 0.18.1-r9
+  status: outdated
+  summary: Fast, secure, efficient backup program
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: restic
+  binname: restic-bash-completion
+  visiblename: restic-bash-completion
+  version: 0.18.1
+  origversion: 0.18.1-r9
+  status: outdated
+  summary: Bash completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: restic
+  binname: restic-doc
+  visiblename: restic-doc
+  version: 0.18.1
+  origversion: 0.18.1-r9
+  status: outdated
+  summary: Fast, secure, efficient backup program (documentation)
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: restic
+  binname: restic-fish-completion
+  visiblename: restic-fish-completion
+  version: 0.18.1
+  origversion: 0.18.1-r9
+  status: outdated
+  summary: Fish completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: restic
+  binname: restic-zsh-completion
+  visiblename: restic-zsh-completion
+  version: 0.18.1
+  origversion: 0.18.1-r9
+  status: outdated
+  summary: Zsh completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: restic
+  binname: restic
+  visiblename: restic
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: newest
+  summary: Fast, secure, efficient backup program
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: restic
+  binname: restic-bash-completion
+  visiblename: restic-bash-completion
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: newest
+  summary: Bash completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: restic
+  binname: restic-doc
+  visiblename: restic-doc
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: newest
+  summary: Fast, secure, efficient backup program (documentation)
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: restic
+  binname: restic-fish-completion
+  visiblename: restic-fish-completion
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: newest
+  summary: Fish completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: restic
+  binname: restic-zsh-completion
+  visiblename: restic-zsh-completion
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: newest
+  summary: Zsh completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: restic
+  binname: restic
+  visiblename: restic
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: newest
+  summary: Fast, secure, efficient backup program
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: restic
+  binname: restic-bash-completion
+  visiblename: restic-bash-completion
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: newest
+  summary: Bash completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: restic
+  binname: restic-doc
+  visiblename: restic-doc
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: newest
+  summary: Fast, secure, efficient backup program (documentation)
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: restic
+  binname: restic-fish-completion
+  visiblename: restic-fish-completion
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: newest
+  summary: Fish completions for restic
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - BSD-2-Clause
+- repo: openmandriva_cooker
+  subrepo: main/release
   srcname: restic
   binnames:
     - restic
   visiblename: restic
-  version: 0.14.0
-  origversion: 0.14.0-1
-  status: outdated
+  version: 0.20.0
+  origversion: 0.20.0-1
+  status: newest
+  summary: Fast, secure backup program
   maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - felix@debian.org
-    - stapelberg@debian.org
+    - bero@lindev.ch
+  licenses:
+    - BSD-2-Clause
   categories:
-    - misc
-- repo: alpine_3_21
-  subrepo: community
-  srcname: restic
-  binname: restic-doc
-  visiblename: restic-doc
-  version: 0.17.3
-  origversion: 0.17.3-r5
-  status: outdated
-  summary: Fast, secure, efficient backup program (documentation)
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_21
-  subrepo: community
-  srcname: restic
-  binname: restic-fish-completion
-  visiblename: restic-fish-completion
-  version: 0.17.3
-  origversion: 0.17.3-r5
-  status: outdated
-  summary: Fish completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_21
-  subrepo: community
-  srcname: restic
-  binname: restic-zsh-completion
-  visiblename: restic-zsh-completion
-  version: 0.17.3
-  origversion: 0.17.3-r5
-  status: outdated
-  summary: Zsh completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: restic
-  binname: restic
-  visiblename: restic
-  version: 0.18.0
-  origversion: 0.18.0-r7
-  status: outdated
-  summary: Fast, secure, efficient backup program
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: restic
-  binname: restic-bash-completion
-  visiblename: restic-bash-completion
-  version: 0.18.0
-  origversion: 0.18.0-r7
-  status: outdated
-  summary: Bash completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: restic
-  binname: restic-doc
-  visiblename: restic-doc
-  version: 0.18.0
-  origversion: 0.18.0-r7
-  status: outdated
-  summary: Fast, secure, efficient backup program (documentation)
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: restic
-  binname: restic-fish-completion
-  visiblename: restic-fish-completion
-  version: 0.18.0
-  origversion: 0.18.0-r7
-  status: outdated
-  summary: Fish completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: restic
-  binname: restic-zsh-completion
-  visiblename: restic-zsh-completion
-  version: 0.18.0
-  origversion: 0.18.0-r7
-  status: outdated
-  summary: Zsh completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: raspbian_stable
-  subrepo: main
-  srcname: restic
-  binnames:
-    - restic
-  visiblename: restic
-  version: 0.18.0
-  origversion: 0.18.0-1
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - felix@debian.org
-    - stapelberg@debian.org
-  categories:
-    - misc
-- repo: alpine_3_23
-  subrepo: community
-  srcname: restic
-  binname: restic
-  visiblename: restic
-  version: 0.18.1
-  origversion: 0.18.1-r7
-  status: outdated
-  summary: Fast, secure, efficient backup program
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: restic
-  binname: restic-bash-completion
-  visiblename: restic-bash-completion
-  version: 0.18.1
-  origversion: 0.18.1-r7
-  status: outdated
-  summary: Bash completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: restic
-  binname: restic-doc
-  visiblename: restic-doc
-  version: 0.18.1
-  origversion: 0.18.1-r7
-  status: outdated
-  summary: Fast, secure, efficient backup program (documentation)
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: restic
-  binname: restic-fish-completion
-  visiblename: restic-fish-completion
-  version: 0.18.1
-  origversion: 0.18.1-r7
-  status: outdated
-  summary: Fish completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: restic
-  binname: restic-zsh-completion
-  visiblename: restic-zsh-completion
-  version: 0.18.1
-  origversion: 0.18.1-r7
-  status: outdated
-  summary: Zsh completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: restic
-  binname: restic
-  visiblename: restic
-  version: 0.18.1
-  origversion: 0.18.1-r9
-  status: outdated
-  summary: Fast, secure, efficient backup program
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: restic
-  binname: restic-bash-completion
-  visiblename: restic-bash-completion
-  version: 0.18.1
-  origversion: 0.18.1-r9
-  status: outdated
-  summary: Bash completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: restic
-  binname: restic-doc
-  visiblename: restic-doc
-  version: 0.18.1
-  origversion: 0.18.1-r9
-  status: outdated
-  summary: Fast, secure, efficient backup program (documentation)
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: restic
-  binname: restic-fish-completion
-  visiblename: restic-fish-completion
-  version: 0.18.1
-  origversion: 0.18.1-r9
-  status: outdated
-  summary: Fish completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: restic
-  binname: restic-zsh-completion
-  visiblename: restic-zsh-completion
-  version: 0.18.1
-  origversion: 0.18.1-r9
-  status: outdated
-  summary: Zsh completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: raspbian_testing
-  subrepo: main
-  srcname: restic
-  binnames:
-    - restic
-  visiblename: restic
-  version: 0.19.1
-  origversion: 0.19.1-1
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - felix@debian.org
-    - stapelberg@debian.org
-  categories:
-    - misc
-- repo: alpine_3_25
-  subrepo: community
-  srcname: restic
-  binname: restic
-  visiblename: restic
-  version: 0.20.0
-  origversion: 0.20.0-r0
-  status: newest
-  summary: Fast, secure, efficient backup program
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: restic
-  binname: restic-bash-completion
-  visiblename: restic-bash-completion
-  version: 0.20.0
-  origversion: 0.20.0-r0
-  status: newest
-  summary: Bash completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: restic
-  binname: restic-doc
-  visiblename: restic-doc
-  version: 0.20.0
-  origversion: 0.20.0-r0
-  status: newest
-  summary: Fast, secure, efficient backup program (documentation)
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: restic
-  binname: restic-fish-completion
-  visiblename: restic-fish-completion
-  version: 0.20.0
-  origversion: 0.20.0-r0
-  status: newest
-  summary: Fish completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: restic
-  binname: restic-zsh-completion
-  visiblename: restic-zsh-completion
-  version: 0.20.0
-  origversion: 0.20.0-r0
-  status: newest
-  summary: Zsh completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: restic
-  binname: restic
-  visiblename: restic
-  version: 0.20.0
-  origversion: 0.20.0-r0
-  status: newest
-  summary: Fast, secure, efficient backup program
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: restic
-  binname: restic-bash-completion
-  visiblename: restic-bash-completion
-  version: 0.20.0
-  origversion: 0.20.0-r0
-  status: newest
-  summary: Bash completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: restic
-  binname: restic-doc
-  visiblename: restic-doc
-  version: 0.20.0
-  origversion: 0.20.0-r0
-  status: newest
-  summary: Fast, secure, efficient backup program (documentation)
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: restic
-  binname: restic-fish-completion
-  visiblename: restic-fish-completion
-  version: 0.20.0
-  origversion: 0.20.0-r0
-  status: newest
-  summary: Fish completions for restic
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - BSD-2-Clause
+    - Backup
 - repo: alpine_edge
   subrepo: community
   srcname: restic
@@ -635,7 +682,7 @@
     - restic-debuginfo
   visiblename: restic
   version: 0.20.0
-  origversion: 0.20.0-alt1
+  origversion: 0.20.0-alt2
   status: newest
   summary: Fast, secure, efficient backup program
   maintainers:
@@ -757,37 +804,21 @@
   summary: Backup tool (zsh completions)
   licenses:
     - BSD-2-Clause
-- repo: chocolatey
-  binname: restic
-  visiblename: Restic
-  version: 0.19.1
-  origversion: null
-  status: outdated
-  summary: Restic is a backup program that is fast, efficient and secure.
-- repo: debian_11
-  subrepo: bullseye/main
+- repo: debian_12
+  subrepo: bookworm/main
   srcname: restic
   binnames:
     - restic
   visiblename: restic
-  version: 0.11.0
-  origversion: 0.11.0-1
+  version: 0.14.0
+  origversion: 0.14.0-1
   status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
-    - felix+debian@gueux.org
+    - felix@debian.org
     - stapelberg@debian.org
   categories:
     - misc
-- repo: scoop
-  subrepo: main
-  binname: restic
-  visiblename: restic
-  version: 0.20.0
-  origversion: null
-  status: newest
-  licenses:
-    - BSD-2-Clause
 - repo: debian_13
   subrepo: trixie/main
   srcname: restic
@@ -942,22 +973,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: updates
-  srcname: restic
-  binnames:
-    - restic
-    - restic-debuginfo
-    - restic-debugsource
-  visiblename: restic
-  version: 0.18.1
-  origversion: 0.18.1-1.fc42
-  status: outdated
-  summary: Fast, secure, efficient backup program
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: release
   srcname: restic
   binnames:
@@ -971,6 +986,22 @@
   summary: Fast, secure, efficient backup program
   licenses:
     - BSD-2-Clause
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: updates
+  srcname: restic
+  binnames:
+    - restic
+    - restic-debuginfo
+    - restic-debugsource
+  visiblename: restic
+  version: 0.18.1
+  origversion: 0.18.1-1.fc42
+  status: outdated
+  summary: Fast, secure, efficient backup program
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0
   categories:
     - Unspecified
 - repo: fedora_43
@@ -1119,6 +1150,20 @@
     - MIT
   categories:
     - app-backup
+- repo: nix_stable_26_11
+  srcname: restic
+  visiblename: restic
+  version: 0.20.0
+  origversion: null
+  status: newest
+  summary: Backup program that is fast, efficient and secure
+  maintainers:
+    - marius@yeai.de
+    - git@djds.dev
+    - nix@dotlambda.de
+    - xiaoyin_c@qq.com
+  licenses:
+    - BSD-2-Clause
 - repo: gentoo
   srcname: app-backup/restic
   visiblename: app-backup/restic
@@ -1146,6 +1191,20 @@
   origversion: null
   status: outdated
   summary: Backup program with multiple revisions, encryption and more
+- repo: homebrew
+  srcname: restic
+  visiblename: restic
+  version: 0.20.0
+  origversion: null
+  status: newest
+  summary: Fast, efficient and secure backup program
+- repo: homebrew
+  srcname: restic
+  visiblename: restic
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Fast, efficient and secure backup program
 - repo: liguros_stable
   srcname: app-backup/restic
   visiblename: app-backup/restic
@@ -1241,6 +1300,20 @@
     - MIT
   categories:
     - app-backup
+- repo: nix_unstable
+  srcname: restic
+  visiblename: restic
+  version: 0.20.0
+  origversion: null
+  status: newest
+  summary: Backup program that is fast, efficient and secure
+  maintainers:
+    - marius@yeai.de
+    - git@djds.dev
+    - nix@dotlambda.de
+    - xiaoyin_c@qq.com
+  licenses:
+    - BSD-2-Clause
 - repo: liguros_develop
   srcname: app-backup/restic
   visiblename: app-backup/restic
@@ -1279,9 +1352,9 @@
   srcname: restic
   binname: restic
   visiblename: restic
-  version: 0.19.1
-  origversion: 0.19.1-1
-  status: outdated
+  version: 0.20.0
+  origversion: 0.20.0-1
+  status: newest
   summary: Fast, secure, efficient backup program
   licenses:
     - BSD
@@ -1394,34 +1467,6 @@
   version: 0.18.1
   origversion: null
   status: outdated
-  summary: Backup program that is fast, efficient and secure
-  maintainers:
-    - marius@yeai.de
-    - git@djds.dev
-    - nix@dotlambda.de
-    - xiaoyin_c@qq.com
-  licenses:
-    - BSD-2-Clause
-- repo: nix_stable_26_11
-  srcname: restic
-  visiblename: restic
-  version: 0.20.0
-  origversion: null
-  status: newest
-  summary: Backup program that is fast, efficient and secure
-  maintainers:
-    - marius@yeai.de
-    - git@djds.dev
-    - nix@dotlambda.de
-    - xiaoyin_c@qq.com
-  licenses:
-    - BSD-2-Clause
-- repo: nix_unstable
-  srcname: restic
-  visiblename: restic
-  version: 0.20.0
-  origversion: null
-  status: newest
   summary: Backup program that is fast, efficient and secure
   maintainers:
     - marius@yeai.de
@@ -1613,7 +1658,7 @@
   binname: restic
   visiblename: sysutils/restic
   version: 0.19.1
-  origversion: 0.19.1nb8
+  origversion: 0.19.1nb9
   status: outdated
   summary: Fast, secure, efficient backup program
   maintainers:
@@ -1625,64 +1670,13 @@
   binname: restic
   visiblename: sysutils/restic
   version: 0.20.0
-  origversion: null
+  origversion: 0.20.0nb1
   status: newest
   summary: Fast, secure, efficient backup program
   maintainers:
     - iquiw@netbsd.org
   categories:
     - sysutils
-- repo: pld
-  srcname: restic
-  visiblename: restic
-  version: 0.19.1
-  origversion: 0.19.1-1
-  status: outdated
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: restic
-  binnames:
-    - restic
-  visiblename: restic
-  version: 0.11.0
-  origversion: 0.11.0-1
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - felix+debian@gueux.org
-    - stapelberg@debian.org
-  categories:
-    - utils
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: restic
-  binnames:
-    - restic
-  visiblename: restic
-  version: 0.18.0
-  origversion: 0.18.0-1
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - felix@debian.org
-    - stapelberg@debian.org
-  categories:
-    - utils
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: restic
-  binnames:
-    - restic
-  visiblename: restic
-  version: 0.14.0
-  origversion: 0.14.0-1
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - felix@debian.org
-    - stapelberg@debian.org
-  categories:
-    - misc
 - repo: rosa_13
   subrepo: contrib/release
   srcname: restic
@@ -1699,6 +1693,15 @@
     - BSD
   categories:
     - Development/Other
+- repo: scoop
+  subrepo: main
+  binname: restic
+  visiblename: restic
+  version: 0.20.0
+  origversion: null
+  status: newest
+  licenses:
+    - BSD-2-Clause
 - repo: slackbuilds
   srcname: system/restic
   visiblename: system/restic
@@ -2018,6 +2021,15 @@
   subrepo: devops
   binname: restic
   visiblename: restic
+  version: 0.19.1
+  origversion: 0.19.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: restic
+  visiblename: restic
   version: 0.19.0
   origversion: 0.19.0-1~ops2deb
   status: legacy
@@ -2140,12 +2152,16 @@
   summary: backup software
   licenses:
     - 2-clause BSD License
-- repo: wakemeops
-  subrepo: devops
-  binname: restic
+- repo: pld
+  srcname: restic
   visiblename: restic
   version: 0.19.1
-  origversion: 0.19.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
+  origversion: 0.19.1-1
+  status: outdated
+- repo: chocolatey
+  binname: restic
+  visiblename: Restic
+  version: 0.19.1
+  origversion: null
+  status: outdated
+  summary: Restic is a backup program that is fast, efficient and secure.
