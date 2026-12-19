@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 37,948 · **Forks**: 2,059 · **Open issues**: 3,075 · **Contributors**: 456
+- **Stars**: 37,964 · **Forks**: 2,059 · **Open issues**: 3,075 · **Contributors**: 456
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 2528 · **Open PRs**: 181 · **Closed issues**: 2583 · **Open issues**: 492 · **Commits**: 10035
+- **Releases**: 52 · **Merged PRs**: 2528 · **Open PRs**: 184 · **Closed issues**: 2583 · **Open issues**: 492 · **Commits**: 10035
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 21 | 50 | 3 | 8 | 62 |
-| last60d | 2026-10-19 | 1 | 39 | 71 | 10 | 27 | 110 |
-| 90d | 2026-09-19 | 1 | 59 | 87 | 17 | 35 | 131 |
-| last180d | 2026-06-21 | 2 | 103 | 128 | 46 | 58 | 215 |
-| 360d | 2025-12-23 | 3 | 231 | 150 | 109 | 88 | 628 |
-| last720d | 2024-12-28 | 5 | 419 | 167 | 221 | 170 | 1291 |
+| 30d | 2026-11-19 | 1 | 21 | 51 | 3 | 6 | 62 |
+| last60d | 2026-10-20 | 1 | 39 | 71 | 10 | 26 | 110 |
+| 90d | 2026-09-20 | 1 | 53 | 90 | 17 | 35 | 131 |
+| last180d | 2026-06-22 | 2 | 103 | 130 | 46 | 58 | 215 |
+| 360d | 2025-12-24 | 3 | 231 | 153 | 109 | 87 | 628 |
+| last720d | 2024-12-29 | 5 | 419 | 170 | 221 | 170 | 1291 |
 
 ## Release assets
 
@@ -99,6 +99,24 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/restic/restic/releases/download/v0.20.0/SHA256SUMS) | 2.4 KiB | `other` |
 | [SHA256SUMS.asc](https://github.com/restic/restic/releases/download/v0.20.0/SHA256SUMS.asc) | 833 B | `other` |
 
+## Distribution status
+
+Reported by **167** distros on [repology.org](https://repology.org/project/restic). **46** are ✅ on the latest upstream release, **93** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.20.0` | ✅ latest |
+| Debian 13 | `0.18.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.18.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.16.4` | ⚠️ outdated |
+| Arch | `0.20.0` | ✅ latest |
+| Homebrew | `0.20.0` | ✅ latest |
+| Fedora rawhide | `0.19.1` | ⚠️ outdated |
+| Nix unstable | `0.20.0` | ✅ latest |
+| Void | `0.20.0` | ✅ latest |
+| Alpine edge | `0.20.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.20.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for restic lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `restic` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +126,4 @@ Install metadata for restic lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:30:00Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:20:04Z._
