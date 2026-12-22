@@ -1,3 +1,184 @@
+- repo: slackbuilds
+  srcname: system/restic
+  visiblename: system/restic
+  version: 0.20.0
+  origversion: null
+  status: newest
+  maintainers:
+    - slackbuilds@dscp.org
+  categories:
+    - system
+- repo: wakemeops
+  subrepo: devops
+  binname: restic
+  visiblename: restic
+  version: 0.19.0
+  origversion: 0.19.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: restic
+  visiblename: restic
+  version: 0.18.1
+  origversion: 0.18.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: restic
+  visiblename: restic
+  version: 0.18.0
+  origversion: 0.18.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: restic
+  visiblename: restic
+  version: 0.17.3
+  origversion: 0.17.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: restic
+  visiblename: restic
+  version: 0.17.2
+  origversion: 0.17.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: restic
+  visiblename: restic
+  version: 0.17.1
+  origversion: 0.17.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: restic
+  visiblename: restic
+  version: 0.17.0
+  origversion: 0.17.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: restic
+  visiblename: restic
+  version: 0.16.5
+  origversion: 0.16.5-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: restic
+  visiblename: restic
+  version: 0.16.4
+  origversion: 0.16.4-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: restic
+  visiblename: restic
+  version: 0.16.3
+  origversion: 0.16.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: restic
+  visiblename: restic
+  version: 0.16.2
+  origversion: 0.16.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: restic
+  visiblename: restic
+  version: 0.16.1
+  origversion: 0.16.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: restic
+  visiblename: restic
+  version: 0.16.0
+  origversion: 0.16.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wikidata
+  srcname: Q113170086
+  visiblename: restic
+  version: 0.20.0
+  origversion: null
+  status: newest
+  summary: backup software
+  licenses:
+    - 2-clause BSD License
+- repo: deepin_25
+  subrepo: community
+  srcname: restic
+  binnames:
+    - restic
+  visiblename: restic
+  version: 0.17.3
+  origversion: 0.17.3-1
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - felix@debian.org
+    - stapelberg@debian.org
+  categories:
+    - misc
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: restic
+  binnames:
+    - restic
+  visiblename: restic
+  version: 0.11.0
+  origversion: 0.11.0-1
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - felix+debian@gueux.org
+    - stapelberg@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: restic
+  binnames:
+    - restic
+  visiblename: restic
+  version: 0.20.0
+  origversion: 0.20.0-1
+  status: newest
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - felix@debian.org
+    - stapelberg@debian.org
+  categories:
+    - misc
 - repo: aerynos
   srcname: restic
   visiblename: restic
@@ -254,6 +435,13 @@
     - soeren+alpine@soeren-tempel.net
   licenses:
     - BSD-2-Clause
+- repo: homebrew
+  srcname: restic
+  visiblename: restic
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Fast, efficient and secure backup program
 - repo: alpine_3_22
   subrepo: community
   srcname: restic
@@ -638,7 +826,7 @@
   binname: restic
   visiblename: restic
   version: 0.19.1
-  origversion: 0.19.1-r1
+  origversion: 0.19.1-r2
   status: outdated
   summary: Backup tool
   licenses:
@@ -649,7 +837,7 @@
   binname: restic-bashcomp
   visiblename: restic-bashcomp
   version: 0.19.1
-  origversion: 0.19.1-r1
+  origversion: 0.19.1-r2
   status: outdated
   summary: Backup tool (bash completions)
   licenses:
@@ -660,7 +848,7 @@
   binname: restic-doc
   visiblename: restic-doc
   version: 0.19.1
-  origversion: 0.19.1-r1
+  origversion: 0.19.1-r2
   status: outdated
   summary: Backup tool (documentation)
   licenses:
@@ -671,7 +859,7 @@
   binname: restic-fishcomp
   visiblename: restic-fishcomp
   version: 0.19.1
-  origversion: 0.19.1-r1
+  origversion: 0.19.1-r2
   status: outdated
   summary: Backup tool (fish completions)
   licenses:
@@ -682,7 +870,7 @@
   binname: restic-man
   visiblename: restic-man
   version: 0.19.1
-  origversion: 0.19.1-r1
+  origversion: 0.19.1-r2
   status: outdated
   summary: Backup tool (manual pages)
   licenses:
@@ -693,7 +881,7 @@
   binname: restic-zshcomp
   visiblename: restic-zshcomp
   version: 0.19.1
-  origversion: 0.19.1-r1
+  origversion: 0.19.1-r2
   status: outdated
   summary: Backup tool (zsh completions)
   licenses:
@@ -765,51 +953,6 @@
     - stapelberg@debian.org
   categories:
     - misc
-- repo: deepin_25
-  subrepo: community
-  srcname: restic
-  binnames:
-    - restic
-  visiblename: restic
-  version: 0.17.3
-  origversion: 0.17.3-1
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - felix@debian.org
-    - stapelberg@debian.org
-  categories:
-    - misc
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: restic
-  binnames:
-    - restic
-  visiblename: restic
-  version: 0.11.0
-  origversion: 0.11.0-1
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - felix+debian@gueux.org
-    - stapelberg@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: restic
-  binnames:
-    - restic
-  visiblename: restic
-  version: 0.20.0
-  origversion: 0.20.0-1
-  status: newest
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - felix@debian.org
-    - stapelberg@debian.org
-  categories:
-    - misc
 - repo: epel_9
   srcname: restic
   binnames:
@@ -825,6 +968,15 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0
   categories:
     - Unspecified
+- repo: scoop
+  subrepo: main
+  binname: restic
+  visiblename: restic
+  version: 0.20.0
+  origversion: null
+  status: newest
+  licenses:
+    - BSD-2-Clause
 - repo: epel_10
   srcname: restic
   binnames:
@@ -1099,13 +1251,6 @@
   version: 0.20.0
   origversion: null
   status: newest
-  summary: Fast, efficient and secure backup program
-- repo: homebrew
-  srcname: restic
-  visiblename: restic
-  version: HEAD
-  origversion: null
-  status: rolling
   summary: Fast, efficient and secure backup program
 - repo: liguros_stable
   srcname: app-backup/restic
@@ -1706,25 +1851,6 @@
     - BSD
   categories:
     - Development/Other
-- repo: scoop
-  subrepo: main
-  binname: restic
-  visiblename: restic
-  version: 0.20.0
-  origversion: null
-  status: newest
-  licenses:
-    - BSD-2-Clause
-- repo: slackbuilds
-  srcname: system/restic
-  visiblename: system/restic
-  version: 0.20.0
-  origversion: null
-  status: newest
-  maintainers:
-    - slackbuilds@dscp.org
-  categories:
-    - system
 - repo: slitaz_i486
   srcname: restic
   binname: restic
@@ -1864,21 +1990,6 @@
   categories:
     - universe/misc
 - repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: restic
-  binnames:
-    - restic
-  visiblename: restic
-  version: 0.12.1
-  origversion: 0.12.1-2
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - felix@debian.org
-    - stapelberg@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_22_04
   subrepo: jammy-updates/universe
   srcname: restic
   binnames:
@@ -1889,6 +2000,21 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - felix@debian.org
+    - stapelberg@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: restic
+  binnames:
+    - restic
+  visiblename: restic
+  version: 0.12.1
+  origversion: 0.12.1-2
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
     - felix@debian.org
     - stapelberg@debian.org
   categories:
@@ -2039,129 +2165,3 @@
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: restic
-  visiblename: restic
-  version: 0.19.0
-  origversion: 0.19.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: restic
-  visiblename: restic
-  version: 0.18.1
-  origversion: 0.18.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: restic
-  visiblename: restic
-  version: 0.18.0
-  origversion: 0.18.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: restic
-  visiblename: restic
-  version: 0.17.3
-  origversion: 0.17.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: restic
-  visiblename: restic
-  version: 0.17.2
-  origversion: 0.17.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: restic
-  visiblename: restic
-  version: 0.17.1
-  origversion: 0.17.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: restic
-  visiblename: restic
-  version: 0.17.0
-  origversion: 0.17.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: restic
-  visiblename: restic
-  version: 0.16.5
-  origversion: 0.16.5-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: restic
-  visiblename: restic
-  version: 0.16.4
-  origversion: 0.16.4-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: restic
-  visiblename: restic
-  version: 0.16.3
-  origversion: 0.16.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: restic
-  visiblename: restic
-  version: 0.16.2
-  origversion: 0.16.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: restic
-  visiblename: restic
-  version: 0.16.1
-  origversion: 0.16.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: restic
-  visiblename: restic
-  version: 0.16.0
-  origversion: 0.16.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wikidata
-  srcname: Q113170086
-  visiblename: restic
-  version: 0.20.0
-  origversion: null
-  status: newest
-  summary: backup software
-  licenses:
-    - 2-clause BSD License
