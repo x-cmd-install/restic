@@ -14,11 +14,11 @@ x install restic
 
 ## Code insight
 
-Total: **82,455** lines of code across **595** files in the top 5 languages.
+Total: **82,858** lines of code across **601** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 71,482 | 6,215 | 13,670 | 566 |
+| Go | 71,885 | 6,232 | 13,725 | 572 |
 | ReStructuredText | 6,586 | 0 | 2,096 | 23 |
 | Sh | 3,798 | 52 | 324 | 4 |
 | PowerShell | 159 | 63 | 48 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.20.0` (2026-11-19)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 29
 
 ## Popularity
 
-- **Stars**: 38,104 · **Forks**: 2,066 · **Open issues**: 3,078 · **Contributors**: 455
+- **Stars**: 38,140 · **Forks**: 2,068 · **Open issues**: 3,081 · **Contributors**: 455
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 2531 · **Open PRs**: 186 · **Closed issues**: 2583 · **Open issues**: 495 · **Commits**: 10040
+- **Releases**: 52 · **Merged PRs**: 2541 · **Open PRs**: 185 · **Closed issues**: 2583 · **Open issues**: 498 · **Commits**: 10076
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 13 | 51 | 2 | 8 | 37 |
-| last60d | 2026-10-24 | 1 | 37 | 72 | 9 | 25 | 113 |
-| 90d | 2026-09-24 | 1 | 56 | 90 | 17 | 37 | 133 |
-| last180d | 2026-06-26 | 2 | 101 | 132 | 46 | 61 | 199 |
-| 360d | 2025-12-28 | 3 | 232 | 154 | 109 | 90 | 631 |
-| last720d | 2025-01-02 | 5 | 419 | 172 | 221 | 171 | 1294 |
+| 30d | 2026-11-24 | 0 | 21 | 50 | 2 | 11 | 66 |
+| last60d | 2026-10-25 | 1 | 46 | 72 | 9 | 28 | 142 |
+| 90d | 2026-09-25 | 1 | 65 | 88 | 17 | 40 | 162 |
+| last180d | 2026-06-27 | 2 | 111 | 129 | 46 | 64 | 235 |
+| 360d | 2025-12-29 | 3 | 242 | 153 | 108 | 93 | 667 |
+| last720d | 2025-01-03 | 5 | 429 | 171 | 221 | 174 | 1330 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for restic lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:09:35Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:14:34Z._
